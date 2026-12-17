@@ -10,6 +10,7 @@
     <PackageReference Include="Microsoft.SemanticKernel" Version="1.83.0" />
     <PackageReference Include="Microsoft.SemanticKernel.Connectors.AzureOpenAI" Version="1.83.0" />
     <PackageReference Include="Microsoft.SemanticKernel.Connectors.Ollama" Version="1.83.0-alpha" />
+    <PackageReference Include="System.Text.Json" Version="10.0.16" />
   </ItemGroup>
 
 </Project>
