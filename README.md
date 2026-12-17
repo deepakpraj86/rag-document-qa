@@ -2,7 +2,10 @@
 
 Upload `.txt` or `.md` files, ask questions about them, and get answers that cite the exact chunks they came from.
 
-This is a **personal project** built to learn and show a retrieval-augmented generation (RAG) pipeline end to end. It is not production software: there is no authentication, the vector index lives in memory, and it has not been load tested.
+This is a **personal project** built to learn and show a retrieval-augmented generation (RAG) pipeline end to end.
+
+**Status:** the API, the front end and the 23 tests are built and pass. **It has not yet been run against a live model.**
+Ollama was not installed on the machine it was built on, so the Ollama and Azure OpenAI paths are untested. The tests use fake model services. It is not production software: there is no authentication, the vector index lives in memory, and it has not been load tested.
 
 ## Architecture
 
